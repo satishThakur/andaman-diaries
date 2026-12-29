@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1798118788236,
+      "tag": "0000_chilly_edwin_jarvis",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1798270705963,
+      "tag": "0001_lean_maestro",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1798517005380,
+      "tag": "0002_stormy_beyonder",
+      "breakpoints": true
+    }
+  ]
+}
